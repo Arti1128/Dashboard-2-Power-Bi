@@ -38,7 +38,7 @@ Understand customer payment preferences.
 
 
 
-# Skills Demonstrated
+# Skills Demonstrated : - 
 Data Cleaning & Transformation
 
 Data Modeling
