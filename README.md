@@ -28,13 +28,14 @@ Identify top-performing customers.
 Evaluate product category and sub-category profitability.
 Understand customer payment preferences.
 
-# Tools & Technologies
+# Tools & Technologies :- 
 
 # Power BI Desktop
 # Power Query
 # DAX (Data Analysis Expressions)
 # Data Modeling
 # Interactive Visualizations
+
 
 
 # Skills Demonstrated
