@@ -31,9 +31,13 @@ Understand customer payment preferences.
 # Tools & Technologies :- 
 
  Power BI Desktop
+ 
  Power Query
+ 
  DAX (Data Analysis Expressions)
+ 
  Data Modeling
+ 
  Interactive Visualizations
 
 
